@@ -64,7 +64,7 @@ Celular embarcado --> transmissão de vídeo
 
 - **Mecânica:** responsável pela estrutura física do carrinho, incluindo o chassi, a fixação dos motores, as rodas e a organização dos componentes. O projeto mecânico está sendo atualizado para melhorar a distribuição dos componentes e o desempenho do veículo.
 - **Eletrônica:** composta pelo ESP32, pelo driver de motores e pelas conexões elétricas necessárias para controlar os dois motores DC. Também inclui a organização da alimentação e a integração dos componentes eletrônicos.
-- **Software:** responsável pela programação do ESP32, pelo recebimento dos comandos, pelo controle da velocidade e do sentido de rotação dos motores e pela integração dos sistemas do carrinho.
+- **Software:** Responsável pelo desenvolvimento da programação do ESP32, sendo criados dois códigos independentes para o controle do carrinho: um utilizando Bluetooth, conectado e controlado pelo aplicativo BT CAR CONTROLLER, e outro utilizando Wi-Fi, permitindo a conexão direta entre o ESP32 e o celular, sem a necessidade de um roteador externo. Ambos os códigos permitem controlar a movimentação do carrinho, incluindo o sentido de rotação e a velocidade dos motores, além da integração com os demais componentes eletrônicos.
 - **Comunicação:** prevê a comunicação com o sistema de controle da competição por UDP, conforme o protocolo definido pela organização. A câmera ESP32-S3-CAM também está prevista para transmitir imagens por Wi-Fi para um celular.
 - **Alimentação:** tensão de 8,4 V, com corrente máxima aproximada de 2 A.
 

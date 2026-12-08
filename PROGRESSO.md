@@ -227,7 +227,7 @@ Não houve.
 
 ## Decisões técnicas da semana
 
-- Mudança na Arquitetura e Design,Eletrônica e Mecânica.
+- Mudança na Arquitetura,Design,Eletrônica e Mecânica.
 - 
 
 ## Demonstração preparada para a AP1

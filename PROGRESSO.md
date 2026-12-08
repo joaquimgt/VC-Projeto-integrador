@@ -209,11 +209,17 @@ Não houve.
 
 ## Concluído
 
-- ____________________
+- Protótipo inicial apresentado.
+- Avaliação da primeira etapa (16/10) realizado.
+- Preparação para demonstração da primeira etapa.
+- Resultados da avaliação usado como orientação.
+- Documentos Revisados.
+- Cronograma conforme o planejado.
+- Problemas indentificados.
 
 ## Não concluído
 
-- ____________________
+- Não houve.
 
 ## Problemas ou impedimentos
 

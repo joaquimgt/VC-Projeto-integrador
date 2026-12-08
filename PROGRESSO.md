@@ -223,11 +223,12 @@ Não houve.
 
 ## Problemas ou impedimentos
 
-- ____________________
+- Velocidade.
 
 ## Decisões técnicas da semana
 
-- ____________________
+- Mudança na Arquitetura e Design,Eletrônica e Mecânica.
+- 
 
 ## Demonstração preparada para a AP1
 

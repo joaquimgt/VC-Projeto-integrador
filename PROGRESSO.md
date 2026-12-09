@@ -262,32 +262,38 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 ## Planejado
 
-- Desenvolver o sistema de direção.
-- Desenvolver o controle de mobilidade em curvas.
-- Criar o sistema responsável pelo controle das manobras para direita e esquerda.
-- Calibrar o sistema de direção.
-
+- Desenvolver e montar um novo chassi com estrutura mais leve.
+- Reduzir o peso total do carrinho sem comprometer sua estabilidade.
+- Adaptar os componentes eletrônicos e mecânicos à nova estrutura.
+- Verificar o posicionamento dos motores e demais componentes.
+  
 ## Concluído
 
-- ...
+- Desenvolvimento e montagem do novo chassi.
+- Redução do tamanho e do peso da estrutura do carrinho.
+- Adaptação dos componentes à nova estrutura.
+- Verificação da montagem e do posicionamento dos componentes.
 
 ## Não concluído
 
-- ...
+- Não houve
 
 ## Problemas ou impedimentos
 
-- ...
+- Não houve
 
 ## Decisões técnicas da semana
 
-- ...
+- Optou-se pela construção de um chassi em vez da diminuição das dimensões da estrutura.
+- Priorizou-se a redução de peso, mantendo os componentes necessários para o funcionamento do carrinho.
+- Foi mantida a estrutura compatível com os sistemas eletrônicos e mecânicos já desenvolvidos.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Velocidade | Muito Boa |
+| Controle | Ok |
 
 ## Próximas ações
 
@@ -297,277 +303,373 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 ## Planejado
 
-- Implementar o sistema de ré.
-- Trabalhar na redução do ruído dos motores.
-- Instalar a ESP32-CAM.
-- Realizar os primeiros testes de imagem com a ESP32-CAM.
+- Aprimorar o sistema de controle via Bluetooth.
+- Implementar melhorias na movimentação para frente e para trás.
+- Ajustar os comandos responsáveis pelas manobras para direita e esquerda.
+- Melhorar a resposta dos motores aos comandos enviados pelo aplicativo.
+- Realizar testes para verificar a precisão e a estabilidade dos movimentos.
 
 ## Concluído
 
-- ...
+- Atualização do código de controle via Bluetooth.
+- Implementação e aprimoramento dos comandos de movimentação.
+- Ajustes na lógica de acionamento dos motores.
+- Realização de testes de movimentação e resposta aos comandos.
 
 ## Não concluído
 
-- ...
+- Não houve registro de atividades pendentes nesta etapa.
 
 ## Problemas ou impedimentos
 
-- ...
+- Não houve
 
 ## Decisões técnicas da semana
 
-- ...
+- Manutenção da comunicação Bluetooth como sistema de controle principal nesta etapa.
+- Organização dos comandos de movimentação para facilitar futuras integrações.
+- Realização de ajustes no software antes da avaliação da Etapa 02.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Comunicação Bluetooth | Funcionando |
+| Movimentação para frente e para trás | Funcionando |
+| Manobras para direita e esquerda | Funcionando |
+| Resposta dos motores | Satisfatória |
 
 ## Próximas ações
 
-- ...
+- Apresentar o carrinho na Avaliação da Etapa 02.
+- Verificar o funcionamento geral do protótipo.
+- Identificar possíveis melhorias para as próximas etapas.
 
 # Semana 8 — 04/11/2026 a 10/11/2026
 
 ## Planejado
 
 - Realizar a Avaliação da Etapa 02 em 10/11.
-- Avaliar o funcionamento dos sistemas desenvolvidos.
-- Identificar problemas e pontos que necessitem de ajustes.
+- Apresentar o carrinho com o novo chassi.
+- Demonstrar o funcionamento do sistema de controle via Bluetooth.
+- Avaliar a movimentação e a resposta dos motores.
+- Identificar possíveis melhorias para o desenvolvimento do projeto.
 
 ## Concluído
 
-- ...
+- Realização da Avaliação da Etapa 02.
+- Apresentação do carrinho com o novo chassi.
+- Demonstração do sistema de controle via Bluetooth.
+- Verificação do funcionamento dos principais componentes do protótipo.
 
 ## Não concluído
 
-- ...
+- Não houve registro de atividades pendentes relacionadas à avaliação.
 
 ## Problemas ou impedimentos
 
-- ...
+- Não houve registro de impedimentos relevantes durante a avaliação.
 
 ## Decisões técnicas da semana
 
-- ...
+- Manter a estrutura atual do carrinho.
+- Dar continuidade ao desenvolvimento de novos sistemas de comunicação e controle.
+- Utilizar os resultados da avaliação como referência para as próximas melhorias.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Funcionamento geral do carrinho | Satisfatório |
+| Comunicação Bluetooth | Funcionando |
+| Movimentação do veículo | Satisfatória |
+| Estrutura do novo chassi | Aprovada para continuidade |
 
 ## Próximas ações
 
-- ...
+- Iniciar o desenvolvimento do controle via Wi-Fi utilizando MQTT.
+- Implementar a comunicação entre o ESP32 e o sistema de controle.
+- Realizar testes de envio e recebimento de comandos.
 
 # Semana 9 — 11/11/2026 a 17/11/2026
 
 ## Planejado
 
-- Implementar o controle do carrinho.
-- Desenvolver o código para um possível controle via Bluetooth.
-- Realizar testes de comunicação e controle.
+- Desenvolver o código de controle via Wi-Fi utilizando o protocolo MQTT.
+- Implementar a comunicação entre o ESP32 e o sistema de controle pela rede Wi-Fi.
+- Configurar o envio e recebimento de comandos pela rede Wi-Fi.
+- Realizar testes de comunicação e resposta aos comandos.
 
 ## Concluído
 
-- ...
+- Desenvolvimento do código de controle utilizando MQTT.
+- Implementação da comunicação entre o ESP32 e o sistema de controle pela rede Wi-Fi.
+- Configuração do envio e recebimento de mensagens.
+- Realização de testes iniciais de comunicação.
 
 ## Não concluído
 
-- ...
+- Aprimoramento e validação da comunicação em diferentes condições de conexão.
 
 ## Problemas ou impedimentos
 
-- ...
+- Necessidade de configurar corretamente a comunicação MQTT entre os dispositivos.
+- Necessidade de realizar testes adicionais para verificar a estabilidade da conexão.
 
 ## Decisões técnicas da semana
 
-- ...
+- Utilização do protocolo MQTT para permitir a troca de mensagens entre o ESP32 e o sistema de controle.
+- Manutenção do Bluetooth como alternativa de controle já desenvolvida.
+- Separação da comunicação e dos comandos de movimentação para facilitar futuras integrações.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Conexão Wi-Fi | Funcionando |
+| Comunicação MQTT | Funcionando |
+| Envio de comandos | Testado |
+| Recebimento de mensagens | Testado |
 
 ## Próximas ações
 
-- ...
+- Integrar o módulo ESP32-CAM ao projeto.
+- Configurar a transmissão de imagens.
+- Realizar testes de funcionamento da câmera.
   
 # Semana 10 — 18/11/2026 a 24/11/2026
 
 ## Planejado
 
-- Validar o sistema de direção.
-- Finalizar o sistema de imagem com a ESP32-CAM.
-- Realizar testes de distância da conexão.
-- Avaliar a resistência mecânica do carrinho.
-- Avaliar a dirigibilidade do veículo.
+- Realizar a integração do módulo ESP32-CAM ao projeto.
+- Configurar a comunicação entre a ESP32-CAM.
+- Implementar a captura e transmissão de imagens.
+- Realizar testes para verificar a qualidade e o funcionamento da transmissão.
+- Verificar a possibilidade de utilizar as imagens como recurso de monitoramento do veículo.
 
 ## Concluído
 
-- ...
+- Integração inicial do módulo ESP32-CAM ao projeto.
+- Configuração da comunicação entre os módulos.
+- Implementação e testes iniciais de captura de imagens.
+- Verificação do funcionamento da câmera e da transmissão de imagens.
 
 ## Não concluído
 
-- ...
+- Aprimoramento da transmissão de imagens.
+- Testes mais aprofundados de estabilidade e alcance da comunicação.
 
 ## Problemas ou impedimentos
 
-- ...
+- Necessidade de ajustar a comunicação entre os módulos.
+- Necessidade de verificar a estabilidade da transmissão durante o funcionamento do veículo.
 
 ## Decisões técnicas da semana
 
-- ...
+- Utilização da ESP32-CAM como módulo responsável pela captura e transmissão de imagens.
+- Integração da câmera ao sistema principal sem comprometer os controles de movimentação.
+- Realização de testes separados para facilitar a identificação de possíveis falhas.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Inicialização da ESP32-CAM | Funcionando |
+| Captura de imagens | Testada |
+| Comunicação entre os módulos | Testada |
+| Transmissão de imagens | Testada |
 
 ## Próximas ações
 
-- ...
+- Desenvolver o código para leitura dos dados do potenciômetro.
+- Integrar as leituras ao sistema de direção.
+- Realizar testes de funcionamento dos volantes.
 
 # Semana 11 — 25/11/2026 a 01/12/2026
 
 ## Planejado
 
-- Realizar ajustes e testes no veículo.
-- Corrigir os problemas encontrados nas etapas anteriores.
-- Fazer uma revisão geral da dirigibilidade.
-- Verificar o funcionamento geral do carrinho.
+- Desenvolver o código responsável pela leitura dos dados do potenciômetro.
+- Implementar a interpretação dos valores recebidos pelo ESP32.
+- Integrar os dados do potenciômetro ao sistema de direção.
+- Realizar testes de funcionamento e movimentação dos volantes.
+- Ajustar a resposta do sistema de direção conforme os valores recebidos.
 
 ## Concluído
 
-- ...
-
+- Desenvolvimento do código para receber os dados do potenciômetro.
+- Implementação da leitura e interpretação dos valores enviados ao ESP32.
+- Integração inicial dos dados ao sistema de controle dos volantes.
+- Realização de testes para verificar a resposta da direção.
+- Ajustes iniciais na leitura e utilização dos valores recebidos.
+  
 ## Não concluído
 
-- ...
+- Aprimoramento da precisão e da calibração dos volantes.
+- Realização de testes mais completos com o sistema integrado ao veículo.
 
 ## Problemas ou impedimentos
 
-- ...
+- Necessidade de ajustar a interpretação dos valores recebidos pelo potenciômetro.
+- Necessidade de calibrar a resposta dos volantes para obter movimentos mais precisos.
 
 ## Decisões técnicas da semana
 
-- ...
-
+- Utilização do volante como dispositivo de entrada para fornecer informações ao sistema de direção.
+- Implementação da leitura dos valores pelo ESP32 para permitir o controle dos movimentos dos volantes.
+- Realização de ajustes progressivos para melhorar a precisão da direção.
+  
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Leitura do potenciômetro | Funcionando |
+| Recebimento dos dados pelo ESP32 | Funcionando |
+| Integração com o sistema de direção | Testada |
+| Movimentação dos volantes | Testada |
 
 ## Próximas ações
 
-- ...
+- Realizar a validação geral do veículo.
+- Verificar a integração entre os sistemas desenvolvidos.
+- Corrigir possíveis falhas encontradas durante os testes.
   
 # Semana 12 — 02/12/2026 a 08/12/2026
 
 ## Planejado
 
-- Realizar a validação final do veículo.
-- Fazer os ajustes finais antes da homologação.
-- Verificar o funcionamento geral do projeto.
-- Atualizar o repositório para 100%.
+- Realizar a validação geral do veículo.
+- Verificar o funcionamento conjunto dos sistemas de movimentação, direção e comunicação.
+- Testar a integração entre o controle via Wi-Fi, o protocolo MQTT e a ESP32-CAM.
+- Realizar ajustes finais na estrutura e nos componentes eletrônicos.
+- Atualizar o repositório com os códigos e registros do projeto.
 
 ## Concluído
 
-- ...
+- Realização das verificações gerais do protótipo.
+- Revisão dos sistemas de controle e comunicação desenvolvidos.
+- Verificação do funcionamento dos componentes eletrônicos e mecânicos.
+- Organização e atualização dos arquivos do projeto.
 
 ## Não concluído
 
-- ...
-
+- Eventuais ajustes identificados durante a validação.
+- Testes adicionais de funcionamento em condições reais de utilização.
+  
 ## Problemas ou impedimentos
 
-- ...
+- Necessidade de verificar a integração entre os diferentes sistemas do veículo.
+- Possibilidade de ajustes na calibração da direção e na comunicação.
 
 ## Decisões técnicas da semana
 
-- ...
+- Priorizar a validação dos sistemas já desenvolvidos antes da homologação.
+- Concentrar os testes no funcionamento integrado do veículo.
+- Priorizar a correção de falhas que possam comprometer a participação na competição.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Movimentação do veículo | TESTADO |
+| Sistema de direção | TESTADO |
+| Comunicação Wi-Fi/MQTT | TESTADO |
+| Transmissão de imagens | A MELHORAR |
+| Funcionamento geral | BOM |
 
 ## Próximas ações
 
-- ...
+- Preparar o veículo para o treino oficial.
+- Realizar os últimos ajustes antes da homologação.
+- Verificar os requisitos técnicos da competição.
   
 # Semana 13 — 09/12/2026 a 15/12/2026
 
 ## Planejado
 
-- Realizar o treino oficial.
-- Preparar o veículo para a homologação.
-- Realizar a homologação em 15/12.
-- Verificar se o veículo está de acordo com os requisitos da competição.
+- Realizar o treino oficial de preparação para a competição.
+- Verificar o funcionamento de todos os sistemas do veículo.
+- Realizar os últimos ajustes na direção e na movimentação.
+- Testar a comunicação e a transmissão de imagens.
+- Preparar o veículo para a homologação oficial em 15/12.
+- Verificar se o protótipo atende aos requisitos técnicos da competição.
 
 ## Concluído
 
-- ...
+- A preencher após a realização dos testes e do treino oficial.
 
 ## Não concluído
 
-- ...
+- A definir conforme o andamento das atividades da semana.
 
 ## Problemas ou impedimentos
 
-- ...
+- A identificar durante os testes e a preparação para a homologação.
 
 ## Decisões técnicas da semana
 
-- ...
+- Priorizar a confiabilidade e a estabilidade do veículo.
+- Evitar alterações estruturais desnecessárias antes da homologação.
+- Priorizar correções que possam comprometer o funcionamento do protótipo durante a competição.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Movimentação do veículo | Pendente |
+| Sistema de direção | Pendente |
+| Comunicação Wi-Fi/MQTT | Pendente |
+| Sistema de câmera | Pendente |
+| Funcionamento geral | Pendente |
 
 ## Próximas ações
 
-- ...
+- Realizar a homologação oficial em 15/12.
+- Preparar o veículo para a competição final.
+- Realizar a última revisão dos componentes.
   
 # Semana 14 — 16/12/2026 a 18/12/2026
 
 ## Planejado
 
 - Preparar o veículo para a competição final.
-- Realizar a última verificação dos sistemas.
+- Realizar uma última verificação dos sistemas eletrônicos e mecânicos.
+- Conferir a integridade da estrutura e a fixação dos componentes.
+- Verificar o funcionamento da direção, movimentação e comunicação.
 - Participar da competição final em 18/12.
-
+  
 ## Concluído
 
-- ...
+- A preencher após a realização da competição.
 
 ## Não concluído
 
-- ...
+- A definir conforme os resultados da preparação e da competição.
 
 ## Problemas ou impedimentos
 
-- ...
-
+- A identificar durante a preparação e a participação na competição.
+  
 ## Decisões técnicas da semana
 
-- ...
+- Priorizar a confiabilidade do veículo durante a competição.
+- Evitar modificações desnecessárias no protótipo após a homologação.
+- Realizar apenas ajustes essenciais para garantir o funcionamento adequado.
+- Manter a configuração validada durante os testes oficiais.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| ... | ... |
+| Verificação da estrutura | Pendente |
+| Sistema de movimentação | Pendente |
+| Sistema de direção | Pendente |
+| Comunicação e câmera | Pendente |
+| Verificação geral do veículo | Pendente |
 
 ## Próximas ações
 
-- ...
+- Participar da competição final em 18/12.
+- Registrar os resultados obtidos.
+- Documentar o desempenho do veículo e possíveis melhorias para projetos futuros.
 

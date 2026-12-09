@@ -20,3 +20,27 @@
 - Escolha de rodas que permitam movimentação sem restrições mecânicas.
 - Modificação do design e dos materiais utilizados na estrutura.
 - Definição de uma configuração com quatro rodas fornecidas pelo professor
+
+---
+
+### - Mudança de Ideia e Novo Design
+
+Após os primeiros testes com o protótipo inicial, foi identificada a necessidade de modificar o projeto, principalmente devido à busca por maior velocidade e menor peso.
+
+A proposta inicial foi substituída por uma estrutura mais compacta e leve, priorizando a redução do peso total do veículo sem comprometer seu funcionamento e sua estabilidade.
+
+As principais mudanças foram:
+
+- Redução das dimensões da estrutura para diminuir o peso.
+- Simplificação do design, priorizando uma construção mais leve.
+- Reorganização dos componentes para melhorar sua distribuição no chassi.
+- Adequação da estrutura para favorecer o desempenho e a velocidade do carrinho.
+
+**Novo design do carrinho:**
+
+|  Primeira Aparência |  Modelo Final |
+| :---: | :---: |
+| <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2b187ec7-3c24-479d-b70e-9f3ed7339c1d" />
+ | <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2f83ebc1-47e7-4e4b-b64e-c58bf6119127" />
+ |
+

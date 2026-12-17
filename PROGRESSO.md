@@ -81,7 +81,7 @@ Não houve.
 |---|---|
 | Funcionamento das rodas do carrinho | Motores funcionando corretamente|
 | | |
-| Montagem do chassi oferecido pela comissão| Optamos por mudar o design e material|
+| Avaliação do chassi fornecido pela comissão| Optamos por mudar o design e material|
 
 ## Próximas ações
 

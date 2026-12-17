@@ -9,19 +9,19 @@
 ### 16/10/2026 ###
   **[ ✓] Avaliação de Progresso 1 (Etapa 01)**
   
-    obs:  
+    obs:  Apresentação do protótipo inicial e avaliação do andamento do projeto.
     
 
 ### 10/11/2026 ###
   **[✓ ] Avaliação de Progresso 2 (Etapa 02)**
   
-    obs:  
+    obs:  Avaliação da evolução do veículo e das etapas de desenvolvimento.
     
 
 ### 15/12/2026 ###
   **[ ✓] Treino oficial e homologação**
   
-    obs:  
+    obs:  Veículo aprovado na homologação oficial.
     
 
 ### 18/12/2026 ###

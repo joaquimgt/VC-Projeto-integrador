@@ -18,13 +18,12 @@
 
 ## Concluído
 
-- Realizar reunião inicial com os membros da equipe.
-- Iniciar o planejamento geral do projeto.
-- Definir as atividades das semanas seguintes.
-- Criar a estrutura inicial do repositório.
-- Preencher a planilha inicial de planejamento.
-- Criação de um diagrama elétrico inicial
-- Repositório organizado com `README.md`, `PLANEJAMENTO.md` e `PROGRESSO.md`.
+- ## Concluído
+
+- Realização da reunião inicial da equipe.
+-  Definição das primeiras atividades e organização do planejamento.
+-  Criação do diagrama elétrico inicial.
+-  Organização do repositório com `README.md`, `PLANEJAMENTO.md` e `PROGRESSO.md`.
 
 ## Não concluído
 Não houve.
@@ -36,7 +35,7 @@ Não houve.
 ## Decisões técnicas da semana
 
 - Decidimos criar um novo chassi e não utilizar o que nos foi fornecido.
-- Foi decidido usar o ESP fornecido + um ESP cam.
+- Definição do uso do ESP32 fornecido e de um módulo ESP32-CAM.
 
 ## Testes realizados
 Não houve.

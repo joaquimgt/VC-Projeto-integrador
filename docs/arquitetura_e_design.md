@@ -40,4 +40,5 @@ As principais mudanças foram:
 
 |  Primeira Aparência |  Modelo Final |
 | :---: | :---: |
-| <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2b187ec7-3c24-479d-b70e-9f3ed7339c1d" /> | <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2f83ebc1-47e7-4e4b-b64e-c58bf6119127" /> |
+| <img width="822" height="1214" alt="image" src="https://github.com/user-attachments/assets/db66a660-558d-43dd-912a-20a179705108" />
+ | <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2f83ebc1-47e7-4e4b-b64e-c58bf6119127" /> |

@@ -7,19 +7,19 @@
     
 
 ### 16/10/2026 ###
-  **[ ] Avaliação de Progresso 1 (Etapa 01)**
+  **[ ✓] Avaliação de Progresso 1 (Etapa 01)**
   
     obs:  
     
 
 ### 10/11/2026 ###
-  **[ ] Avaliação de Progresso 2 (Etapa 02)**
+  **[✓ ] Avaliação de Progresso 2 (Etapa 02)**
   
     obs:  
     
 
 ### 15/12/2026 ###
-  **[ ] Treino oficial e homologação**
+  **[ ✓] Treino oficial e homologação**
   
     obs:  
     

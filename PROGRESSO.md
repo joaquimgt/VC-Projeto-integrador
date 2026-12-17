@@ -118,7 +118,7 @@ Não houve.
 ## Problemas ou impedimentos
 
 - Não montamos o novo chassi pois ainda estamos testando o funcionamento do carrinho com o chassi fornecido.
-- Nossa peça de acrilico que liga o motor com as rodas quebrou, porém ja resolvemos foi colado com cola.
+- A peça de acrílico responsável pela ligação entre o motor e as rodas quebrou durante os testes. O problema foi solucionado por meio de colagem.
 
 ## Decisões técnicas da semana
 
@@ -126,12 +126,10 @@ Não houve.
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Controle do carrinho | carrinho desenvolveu bem  |
-|---|---|
-| roda ball carter no carrinho| melhor empenho que a roda boba louca, mas está lento |
-
+Teste | Resultado
+--- | ---
+Controle do carrinho | Funcionamento inicial satisfatório.
+Roda ball caster | Apresentou melhor desempenho em comparação à roda anteriormente utilizada, mas o veículo ainda apresentava baixa velocidade.
 
 ## Próximas ações
 

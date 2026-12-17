@@ -13,9 +13,9 @@
     
 
 ### 10/11/2026 ###
-  **[✓ ] Avaliação de Progresso 2 (Etapa 02)**
+  **[ ] Avaliação de Progresso 2 (Etapa 02)**
   
-    obs:  Avaliação da evolução do veículo e das etapas de desenvolvimento.
+    obs:  Não houve a avaliação da evolução do veículo e das etapas de desenvolvimento.
     
 
 ### 15/12/2026 ###

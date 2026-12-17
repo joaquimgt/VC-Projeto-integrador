@@ -1,6 +1,6 @@
 # Registro de Progresso — Projeto Integrador
 
-**Equipe:** Equipe Velozes e curiosos(VC)  
+**Equipe:** Equipe Velozes e curiosos (VC)  
 **Turma:** MECA 3M  
 **Professor técnico:**  José Soares Batista Lopes
 

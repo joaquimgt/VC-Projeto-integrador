@@ -675,3 +675,243 @@ void loop() {
   mqttClient.loop();
 }
 ```
+# Código Volante(Final): #
+
+```
+#include <WiFi.h>
+#include <PubSubClient.h>
+#include <ESP32Servo.h>
+#include <math.h>
+
+// Configurações Wi-Fi e MQTT
+const char* WIFI_SSID   = "projetoIntegrador";
+const char* WIFI_PASS   = "integrador";
+const char* MQTT_SERVER = "192.168.0.101";
+const int   MQTT_PORT   = 1883;
+const char* MQTT_TOPIC  = "dados_volante";
+
+WiFiClient espClient;
+PubSubClient mqttClient(espClient);
+Servo meuServo;
+
+// Pinos da Ponte H, Servo e LED de status Wi-Fi
+const int IN1 = 27;
+const int IN2 = 26;
+const int EN  = 13;
+const int SERVO_PIN = 5;
+const int LED_WIFI  = 2; // Ajuste caso o LED azul da sua placa use outro pino
+
+// Calibração do Servo e PWM
+const int ANGULO_CENTRO   = 54;
+const int ANGULO_ESQ      = 97;   // Valor do volante = -1.0 (após ganho)
+const int ANGULO_DIR      = 10;   // Valor do volante = +1.0 (após ganho)
+const int PWM_MINIMO      = 100;
+const float ZONA_MORTA    = 0.05f; // Evita ruído próximo de 0
+const float GANHO_VOLANTE = 2.0f;  // Esterço máximo aos 180° se +-1.0 = +-360° (use 4.0f se +-1.0 = +-720°)
+
+int ajustarPwmMinimo(int valorBruto) {
+  if (valorBruto <= 0) return 0;
+  return map(valorBruto, 1, 255, PWM_MINIMO, 255);
+}
+
+void stopMotor() {
+  digitalWrite(IN1, LOW);
+  digitalWrite(IN2, LOW);
+  analogWrite(EN, 0);
+}
+
+// Converte eixo de -1.0 (esquerda) a +1.0 (direita) para ângulo do servo
+int calcularAnguloServo(float direcao) {
+  direcao = constrain(direcao, -1.0f, 1.0f);
+  if (fabs(direcao) < ZONA_MORTA) {
+    return ANGULO_CENTRO;
+  }
+
+  if (direcao < 0.0f) {
+    // -1.0 -> ANGULO_ESQ (97), 0.0 -> ANGULO_CENTRO (54)
+    float fator = (-direcao); // 0.0 a 1.0
+    return (int)round(ANGULO_CENTRO + fator * (ANGULO_ESQ - ANGULO_CENTRO));
+  } else {
+    // 0.0 -> ANGULO_CENTRO (54), +1.0 -> ANGULO_DIR (10)
+    float fator = direcao; // 0.0 a 1.0
+    return (int)round(ANGULO_CENTRO + fator * (ANGULO_DIR - ANGULO_CENTRO));
+  }
+}
+
+// Aplica acelerador: > 0 frente (0..1), < 0 ré (0..-1), 0 parado
+void aplicarAcelerador(float acelerador) {
+  acelerador = constrain(acelerador, -1.0f, 1.0f);
+
+  if (fabs(acelerador) < ZONA_MORTA) {
+    stopMotor();
+    return;
+  }
+
+  int valorBruto = (int)round(fabs(acelerador) * 255.0f);
+  int pwm = ajustarPwmMinimo(valorBruto);
+
+  if (acelerador > 0.0f) {
+    // Frente
+    Serial.println("ta fazendo o comando");
+    digitalWrite(IN1, LOW);
+    digitalWrite(IN2, HIGH);
+    analogWrite(EN, pwm);
+  } else {
+    // Ré
+    digitalWrite(IN2, LOW);
+    digitalWrite(IN1, HIGH);
+    analogWrite(EN, pwm);
+  }
+}
+
+// Aceita formatos como: "-0.45,0.80" ou "-0.45 0.80" ou "dir:-0.45,acel:0.80"
+float extrairValorChave(const String& json, const char* chave) {
+  int pos = json.indexOf(chave);
+  if (pos < 0) return 0.0f;
+
+  int doisPontos = json.indexOf(':', pos);
+  if (doisPontos < 0) return 0.0f;
+
+  int inicio = doisPontos + 1;
+  while (inicio < (int)json.length() && (json[inicio] == ' ' || json[inicio] == '"')) {
+    inicio++;
+  }
+
+  String numeroStr = "";
+  while (inicio < (int)json.length()) {
+    char c = json[inicio];
+    if ((c >= '0' && c <= '9') || c == '-' || c == '+' || c == '.') {
+      numeroStr += c;
+      inicio++;
+    } else {
+      break;
+    }
+  }
+
+  return numeroStr.length() > 0 ? numeroStr.toFloat() : 0.0f;
+}
+
+void interpretarPayload(const String& msg) {
+  float dirVal = 0.0f;
+  float acelVal = 0.0f;
+
+  if (msg.indexOf("volante") >= 0 || msg.indexOf("acelerador") >= 0) {
+    dirVal  = extrairValorChave(msg, "volante");
+    acelVal = extrairValorChave(msg, "acelerador");
+  } else {
+    // Fallback caso algum teste envie formato simples tipo "-0.45,0.80"
+    String limpa = msg;
+    limpa.replace("dir:", "");
+    limpa.replace("acel:", "");
+    limpa.replace("{", "");
+    limpa.replace("}", "");
+    limpa.replace("\"", "");
+    limpa.trim();
+
+    char buf[80];
+    limpa.toCharArray(buf, sizeof(buf));
+    char* token = strtok(buf, ",; ");
+    if (token != nullptr) {
+      dirVal = atof(token);
+      token = strtok(nullptr, ",; ");
+      if (token != nullptr) {
+        acelVal = atof(token);
+      }
+    }
+  }
+
+  float dirAjustada = constrain(dirVal * GANHO_VOLANTE, -1.0f, 1.0f);
+  int angulo = calcularAnguloServo(dirAjustada);
+  Serial.println(angulo);
+  meuServo.write(angulo);
+  aplicarAcelerador(acelVal);
+
+  Serial.print("Payload: ");
+  Serial.print(msg);
+  Serial.print(" -> Dir=");
+  Serial.print(dirAjustada, 2);
+  Serial.print(" | Acel=");
+  Serial.println(acelVal, 2);
+}
+
+void callbackMqtt(char* topic, byte* payload, unsigned int length) {
+  String mensagem = "";
+  for (unsigned int i = 0; i < length; i++) {
+    mensagem += (char)payload[i];
+  }
+  mensagem.trim();
+  if (mensagem.length() > 0) {
+    interpretarPayload(mensagem);
+  }
+}
+
+void conectarWiFi() {
+  if (WiFi.status() == WL_CONNECTED) {
+    return;
+  }
+
+  digitalWrite(LED_WIFI, LOW);
+  WiFi.mode(WIFI_STA);
+  WiFi.begin(WIFI_SSID, WIFI_PASS);
+  Serial.print("Conectando ao Wi-Fi ");
+  Serial.print(WIFI_SSID);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(400);
+    Serial.print(".");
+  }
+
+  Serial.println();
+  Serial.print("Wi-Fi conectado! IP: ");
+  Serial.println(WiFi.localIP());
+}
+
+void reconectarMqtt() {
+  while (!mqttClient.connected()) {
+    Serial.print("Conectando ao MQTT ");
+    Serial.print(MQTT_SERVER);
+    Serial.print("...");
+
+    String clientId = "ESP32_Carrinho_2" + String((uint32_t)ESP.getEfuseMac(), HEX);
+    if (mqttClient.connect(clientId.c_str())) {
+      Serial.println(" conectado!");
+      mqttClient.subscribe(MQTT_TOPIC);
+      Serial.print("Assinado topico: ");
+      Serial.println(MQTT_TOPIC);
+    } else {
+      Serial.print(" falhou (rc=");
+      Serial.print(mqttClient.state());
+      Serial.println("), tentando em 2s");
+      stopMotor();
+      delay(2000);
+    }
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+  delay(400);
+
+  pinMode(IN1, OUTPUT);
+  pinMode(IN2, OUTPUT);
+  pinMode(EN, OUTPUT);
+  pinMode(LED_WIFI, OUTPUT);
+  digitalWrite(LED_WIFI, LOW);
+
+  meuServo.attach(SERVO_PIN, 500, 2400);
+  meuServo.write(ANGULO_CENTRO);
+  stopMotor();
+
+  conectarWiFi();
+  mqttClient.setServer(MQTT_SERVER, MQTT_PORT);
+  mqttClient.setCallback(callbackMqtt);
+}
+
+void loop() {
+  conectarWiFi();
+  if (!mqttClient.connected()) {
+    reconectarMqtt();
+  }
+  mqttClient.loop();
+}
+```

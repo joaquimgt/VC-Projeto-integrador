@@ -48,7 +48,7 @@ Novo carro, mudança na alimentação, ponte H, camera e sistema do motor.
 | Regulador de tensão | mini360 |
 
 ### Princípio de funcionamento: ###
-A tensão das baterias que estão em série(8.4) é regulada para 5v. Após isso o esp e a ponte h são alimentados por essa tensão e o os comandos enviados pelo esp chegam no ci que aciona o motor. Os capacitores servem pra suavizar as comutações rápidas na mudança de direção, além de segurar quedas momentâneas de tensão.
+A tensão das baterias que estão em série(8.4) é regulada para 5v. Após isso o esp e a ponte h são alimentados por essa tensão e o os comandos enviados pelo esp chegam no ci que aciona o motor e no servo que direciona o eixo frontal. Os capacitores servem pra suavizar as comutações rápidas na mudança de direção, além de segurar quedas momentâneas de tensão.
 
 ## Circuito pronto: ##
 <img width="481" height="641" alt="image" src="https://github.com/user-attachments/assets/12a94e85-f209-4f93-9eec-503ec48182e5" />

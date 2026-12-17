@@ -33,6 +33,27 @@ interferência e perda de pacotes durante a transmissão do vídeo e do controle
 # Reajuste técnico do sistema: #
 A ideia do motor turbo não pareceu funcionar bem em testes, logo o carrinho foi montado utilizando um Esp32, ponte H e as baterias com um interruptor para ligar e desligar.
 
+# Reajuste técnico do sistema: #
+Novo carro, mudança na alimentação, ponte H, camera e sistema do motor.
+
+## Componentes: ##
+| Componente | Tipo/Especificações |
+|---|---|
+| Esp32 | Esp32 devkitv1 |
+| Ponte H | ci L293D |
+|  Servo motor | MicroServo SG90 |
+| 1x Motor cc | Motor cc (acoplado a uma engrenagem) |
+| CAPACITORES | 2x 100nF; 1x 460uF |
+| Baterias | 2x 4.2V recarregáveis |
+| Regulador de tensão | mini360 |
+
+### Princípio de funcionamento: ###
+A tensão das baterias que estão em série(8.4) é regulada para 5v. Após isso o esp e a ponte h são alimentados por essa tensão e o os comandos enviados pelo esp chegam no ci que aciona o motor. Os capacitores servem pra suavizar as comutações rápidas na mudança de direção, além de segurar quedas momentâneas de tensão.
+
+## Circuito pronto: ##
+
+
+
 
 
   

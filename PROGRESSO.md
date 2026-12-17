@@ -177,11 +177,15 @@ Não houve.
 - Circuito para medir a carga da bateria automaticamente
 - Sistema com 4 rodas a partir das fornecidas pelo professor orientador
 
+
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| ____________________ | ____________________ |
+Teste | Resultado
+--- | ---
+Acionamento e funcionamento dos motores | Funcionamento verificado.
+Movimentação para frente e para trás | Sistema desenvolvido e testado.
+Comandos de curvas | Sistema desenvolvido e testado.
+Nível de carregamento das baterias | Verificado; a descarga da bateria prejudicou alguns testes de velocidade.
 
 ## Próximas ações
 
@@ -227,36 +231,37 @@ Não houve.
 
 ## Decisões técnicas da semana
 
-- Mudança na Arquitetura,Design,Eletrônica e Mecânica.
+- Mudança na arquitetura, design, eletrônica e mecânica.
 - 
+
 
 ## Demonstração preparada para a AP1
 
-Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancada.
+- Apresentação do protótipo inicial e demonstração dos comandos de movimentação do carrinho.
+- Explicação da montagem e dos componentes utilizados.
 
-## Situação geral na AP1
+## Entregas concluídas
 
-### Entregas concluídas
+- Montagem do primeiro protótipo.
+-  Implementação dos comandos básicos de movimentação.
+-  Integração inicial dos componentes eletrônicos.
 
-- ____________________
+## Entregas parcialmente concluídas
 
-### Entregas parcialmente concluídas
+- Ajustes na velocidade e no controle do carrinho.
+- Testes de funcionamento e integração dos componentes.
 
-- ____________________
+## Entregas não concluídas
 
-### Entregas não concluídas
+- Finalização dos ajustes de desempenho do veículo.
 
-- ____________________
+## Alterações em relação ao planejamento
 
-### Principais alterações em relação ao planejamento original
+- Algumas etapas precisaram de mais tempo devido aos ajustes necessários no protótipo.
 
-- ____________________
+## Justificativas
 
-### Justificativas
-
-- ____________________
-
----
+- O funcionamento do carrinho ainda apresentava dificuldades relacionadas à velocidade e ao controle, sendo necessário realizar novos testes antes de avançar no desenvolvimento.
 
 # Semana 6 — 21/10/2026 a 27/10/2026
 
@@ -590,62 +595,55 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
   
 # Semana 13 — 09/12/2026 a 15/12/2026
 
-## Planejado
-
-- Realizar o treino oficial de preparação para a competição.
-- Verificar o funcionamento de todos os sistemas do veículo.
-- Realizar os últimos ajustes na direção e na movimentação.
-- Testar a comunicação e a transmissão de imagens.
-- Preparar o veículo para a homologação oficial em 15/12.
-- Verificar se o protótipo atende aos requisitos técnicos da competição.
 
 ## Concluído
 
-- Realizar o treino oficial de preparação para a competição.
-- Verificar o funcionamento de todos os sistemas do veículo.
-- Realizar os últimos ajustes na direção e na movimentação.
-- Testar a comunicação e a transmissão de imagens.
-- Preparar o veículo para a homologação oficial em 15/12.
-- Verificar se o protótipo atende aos requisitos técnicos da competição.
-- Alteração no software a fim de que ele fique menos responsivo.
+* Realização do treino oficial de preparação para a competição.
+* Verificação do funcionamento dos sistemas do veículo.
+* Realização de ajustes na direção e na movimentação.
+* Testes de comunicação e transmissão de imagens.
+* Realização de alterações no software para ajustar a resposta do veículo aos comandos do volante.
+* Substituição da ESP32-CAM pela câmera do celular, devido às limitações observadas nos testes.
+* Aprovação do veículo na homologação oficial realizada em 15/12.
 
 ## Não concluído
 
-- A definir conforme o andamento das atividades da semana.
+* Não houve
 
 ## Problemas ou impedimentos
 
-- Carrinho atende muito aos comandos, o que o torna muito reativo às informações do volante.
+* O veículo apresentava resposta excessivamente rápida aos comandos do volante, exigindo ajustes no software.
+* A transmissão de imagens pela ESP32-CAM apresentou limitações, levando à adoção da câmera do celular.
 
 ## Decisões técnicas da semana
 
-- Priorizar a confiabilidade e a estabilidade do veículo.
-- Evitar alterações estruturais desnecessárias antes da homologação.
-- Mudanças no código de dirigibilidade do carrinho.
-- Decisão de uso do celular como câmera em razão dos testes feitos com ESP CAM
+* Priorizar a confiabilidade e a estabilidade do veículo.
+* Evitar alterações estruturais desnecessárias antes da homologação.
+* Realizar ajustes no código de dirigibilidade para controlar melhor a resposta aos comandos.
+* Utilizar a câmera do celular em substituição à ESP32-CAM.
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Movimentação do veículo | Bem rápido |
-| Sistema de direção | Bom, piloto bem treinado|
-| Comunicação Wi-Fi/MQTT | Bom |
-| Sistema de câmera | Uptamos por utilizar a câmera do celular|
-| Funcionamento geral | Carrinho segue gerando expectativas para o bom desempenho na corrida|
+Teste | Resultado
+--- | ---
+Movimentação do veículo | Velocidade elevada, com necessidade de ajustes na resposta aos comandos.
+Sistema de direção | Funcionamento satisfatório durante os testes.
+Comunicação Wi-Fi/MQTT | Funcionamento satisfatório.
+Sistema de câmera | Optou-se pela utilização da câmera do celular.
+Funcionamento geral | Veículo aprovado na homologação oficial.
 
 ## Próximas ações
 
-- Realizar a homologação oficial em 15/12.
-- Preparar o veículo para a competição final.
-- Realizar a última revisão dos componentes.
-  
+* Preparar o veículo para a competição final.
+* Realizar a última revisão dos componentes.
+* Participar da competição em 18/12.
+
 # Semana 14 — 16/12/2026 a 18/12/2026
 
 ## Planejado
 
 - Preparar o veículo para a competição final.
-- Realizar uma última verificação dos sistemas eletrônicoens e mecânicos.
+- Realizar uma última verificação dos sistemas eletrônicos e mecânicos.
 - Conferir a integridade da estrutura e a fixação dos componentes.
 - Verificar o funcionamento da direção, movimentação e comunicação.
 - Participar da competição final em 18/12.

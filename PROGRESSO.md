@@ -70,7 +70,7 @@ Não houve.
 - Pouco tempo de reunião com o técnico
 
 ## Decisões técnicas da semana
-- Mudança de material da confecção do novo chassi:PETG(ou acrílico, faremos testes). No lugar do inicialmente planejado, PLA.
+- Avaliação da substituição do PLA por PETG ou acrílico para a fabricação do novo chassi, com previsão de testes para definir o material.
 - Decidimos utilizar o sistema 4WD.
 - Não utilizaremos mais a turbina como planejado inicialmente.
 - Utilizar uma roda que fosse unidirecional sem restrição mecânica.

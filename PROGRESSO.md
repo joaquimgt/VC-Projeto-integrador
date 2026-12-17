@@ -60,7 +60,7 @@ Não houve.
 - Criação do projeto de um novo chassi.
 - Projeto do carrinho no Fusion 360
 - Definir a montagem dos componentes no novo chassi.
--Teste de funcionamento das rodas do carrinho
+- Teste de funcionamento das rodas do carrinho
 
 ## Não concluído
 Não houve.

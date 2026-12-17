@@ -32,7 +32,7 @@ Solução escolhida pela equipe.
 - **Direção:** Variação da velocidade das rodas;
 - **Controlador principal:** ESP32 devkitv1;
 - **Driver de motores:** Ponte H (Módulo L298n);
-- **Câmera embarcada:** ESP32 S3 CAM;
+- **Câmera embarcada:** Câmera de um celular
 - **Estratégia de alimentação:** 4 baterias AA recarregáveis (Em análise);
 - **Recursos de automação:** imagem transmitida do ESP cam pro celular via WiFi.
 

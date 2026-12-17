@@ -28,19 +28,17 @@ Desenvolver um veículo terrestre em pequena escala para participação na Compe
 
 Solução escolhida pela equipe.
 
-- **Arquitetura de tração:** diferencial com dois motores;
-- **Direção:** Variação da velocidade das rodas;
+- **Arquitetura de tração:** mini redução com motor cc;
+- **Direção:** Eixo direcional;
 - **Controlador principal:** ESP32 devkitv1;
-- **Driver de motores:** Ponte H (Módulo L298n);
-- **Câmera embarcada:** Câmera de um celular
-- **Estratégia de alimentação:** 4 baterias AA recarregáveis (Em análise);
-- **Recursos de automação:** imagem transmitida do ESP cam pro celular via WiFi.
+- **Driver de motores:** Ponte H (L293d);
+- **Câmera embarcada:** Câmera de um celular;
+- **Estratégia de alimentação:** 2 baterias AA recarregáveis;
+- **Recursos de automação:** imagem do celular transmitida pro computador via WiFi.
 
 ---
 
 ## 3. Arquitetura geral
-
-Inserir aqui um diagrama da arquitetura do sistema ou um link para o arquivo correspondente em `docs/arquitetura/`.
 
 Exemplo de organização:
 
@@ -51,9 +49,8 @@ Volante da organização
         v
       ESP32
         |
-        +--> controle dos motores
-        +--> sensores
-        +--> atuadores
+        +--> controle do motore
+        +--> Servo
         |
         +--> MQTT --> telemetria
 
@@ -63,7 +60,7 @@ Celular embarcado --> transmissão de vídeo
 ### Subsistemas
 
 - **Mecânica:** responsável pela estrutura física do carrinho, incluindo o chassi, a fixação dos motores, as rodas e a organização dos componentes. O projeto mecânico está sendo atualizado para melhorar a distribuição dos componentes e o desempenho do veículo.
-- **Eletrônica:** composta pelo ESP32, pelo driver de motores e pelas conexões elétricas necessárias para controlar os dois motores DC. Também inclui a organização da alimentação e a integração dos componentes eletrônicos.
+- **Eletrônica:** composta pelo ESP32, pelo driver de motores e pelas conexões elétricas necessárias para controlar o motor CC. Também inclui a organização da alimentação e a integração dos componentes eletrônicos.
 - **Software:** Responsável pelo desenvolvimento da programação do ESP32, sendo criados dois códigos independentes para o controle do carrinho: um utilizando Bluetooth, conectado e controlado pelo aplicativo BT CAR CONTROLLER, e outro utilizando Wi-Fi, permitindo a conexão direta entre o ESP32 e o celular, sem a necessidade de um roteador externo. Ambos os códigos permitem controlar a movimentação do carrinho, incluindo o sentido de rotação e a velocidade dos motores, além da integração com os demais componentes eletrônicos.
 - **Comunicação:** prevê a comunicação com o sistema de controle da competição por UDP, conforme o protocolo definido pela organização. A câmera ESP32-S3-CAM também está prevista para transmitir imagens por Wi-Fi para um celular.
 - **Alimentação:** tensão de 8,4 V, com corrente máxima aproximada de 2 A.
@@ -80,7 +77,12 @@ Celular embarcado --> transmissão de vídeo
 *- 0.6-Desenvolvimento do código para comandos via Bluetooth*.;   
 *- 0.7-Sistema de direção básica testado*.;  
 *- 0.8-Teste de desenvolvimento com rodas frontais*.;   
-*- 0.9-Organização do carrinho e documentos para avaliaçãoda Etapa 1*.;   
+*- 0.9-Organização do carrinho e documentos para avaliaçãoda Etapa 1*.;
+*- 1.0-Criação de um novo carrinho*.;
+*- 1.1-Chassi pronto, e sistema elétrico também*.;
+*- 1.2-Testes com código via bluethooth*.;
+*- 1.3-Primeiros testes com o volante*.;
+*- 1.4-Treinamento do piloto(carro pronto)*.;
 
 
 ### Concluído
@@ -93,19 +95,8 @@ Celular embarcado --> transmissão de vídeo
 - [✓] Integração mecânica
 - [✓] Integração eletroeletrônica
 - [✓] Teste do veículo em movimento
-- [ ] Integração da câmera
-- [ ] Outros: ____________________
+- [✓] Integração da câmera
 
-### Em desenvolvimento
-
-- Confecção de revestimentos para os pneus dos carrinhos.
-- Encoder mecânico para sincronização das rodas.
-
-
-### Pendências principais
-
-- Encoder mecânico ou óptico.
-- Arranjo de Oring para pneus
 
 ---
 
@@ -132,14 +123,6 @@ Documentação técnica nas seguintes pastas:
 - Lista de materiais: **docs -> mecânica.md**
 - Registros de testes: **README.md**
 
-### Documentos disponíveis
-
-- Arquitetura geral: ____________________
-- Projeto mecânico: ____________________
-- Diagrama elétrico: ____________________
-- Documentação do software: ____________________
-- Lista de materiais: ____________________
-- Registros de testes: ____________________
 
 ---
 
@@ -148,10 +131,9 @@ Documentação técnica nas seguintes pastas:
 | Item | Quantidade | Origem | Situação |
 |---|---:|---|---|
 | ESP32 | 1 | Kit da organização | Disponível |
-| Motor DC | 2 | Kit da organização | Disponível |
-| Driver de motor | 1 | Kit da organização | Disponível |
-| Ponte H | 1 | Kit da organização | Disponível |
-| Chave interruptor| 1 | Equipe | Disponível |
+| Motor DC | 1 | pessoal | Disponível |
+| Driver de motor | 1 | pessoal | Disponível |
+| Servo motor | 1 | pessoal | Disponível |
 
 ---
 
@@ -159,10 +141,9 @@ Documentação técnica nas seguintes pastas:
 
 ### Comandos
 
-- Protocolo: UDP unicast
-- Porta: 5000
-- Formato: JSON em UTF-8
-- Frequência nominal: 60 Hz
+- Protocolo: Mqtt
+- Porta: 1880
+
 
 Formato esperado:
 
@@ -177,11 +158,11 @@ Formato esperado:
 
 ### Telemetria
 
-- Protocolo: MQTT 3.1.1 sobre TCP
-- Porta: 1883
-- Tópico previsto: `carrinhos/<equipe>/telemetria`
+- Protocolo: MQTT 
+- Porta: 1880
+- Tópico previsto: `dados_volante`
 
-Os campos definitivos de telemetria serão definidos pela equipe em conjunto com os professores.
+
 
 ---
 
@@ -195,11 +176,12 @@ Registrar os testes relevantes do projeto. Para registros mais detalhados, utili
 | 18/9/2026 | Montagem do chassi oferecido pelo professor | Carro estável porém pesado | Organizar componentes no carro |
 | 25/9/2026 | Controle do carrinho | Código funcionou muito bem, carrinho com movimentação livre | Avançar no código visando eficiência |
 | 25/9/2026 | Roda ball carter no carrinho | Ideia interessante mas gerou bastante atrito e redução de velocidade | Conseguir rodas para a frente do carro |
+| 10/10/2026 | Carro novo , mecânica inicial (rotação, direção etc) |
+| 16/10/2026 | dirigibilidade pelo bluethooth |
+| 19/11/2026 | Testes no volante |
 
-
-Controle do carrinho
 ---
 
 ## 10. Observações
 
-Registrar aqui informações importantes que não se encaixem nas demais seções.
+O projeto sofreu várias alterações durante seu tempo de duração, mas no final o resultado foi bastante satisfatório embora totalmente diferente de algumas ideias iniciais. As quais foram pensadas, descartadas e/ou aprimoradas no modelo final.

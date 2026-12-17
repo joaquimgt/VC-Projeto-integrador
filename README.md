@@ -77,12 +77,12 @@ Celular embarcado --> transmissão de vídeo
 *- 0.6-Desenvolvimento do código para comandos via Bluetooth*.;   
 *- 0.7-Sistema de direção básica testado*.;  
 *- 0.8-Teste de desenvolvimento com rodas frontais*.;   
-*- 0.9-Organização do carrinho e documentos para avaliaçãoda Etapa 1*.;
-*- 1.0-Criação de um novo carrinho*.;
-*- 1.1-Chassi pronto, e sistema elétrico também*.;
-*- 1.2-Testes com código via bluethooth*.;
-*- 1.3-Primeiros testes com o volante*.;
-*- 1.4-Treinamento do piloto(carro pronto)*.;
+*- 0.9-Organização do carrinho e documentos para avaliação da Etapa 1*.;  
+*- 1.0-Criação de um novo carrinho*.;  
+*- 1.1-Chassi pronto, e sistema elétrico também*.;  
+*- 1.2-Testes com código via bluethooth*.;  
+*- 1.3-Primeiros testes com o volante*.;  
+*- 1.4-Treinamento do piloto(carro pronto)*.;  
 
 
 ### Concluído

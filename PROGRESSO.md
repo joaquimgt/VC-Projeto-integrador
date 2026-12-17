@@ -18,8 +18,6 @@
 
 ## Concluído
 
-
-
 - Realização da reunião inicial da equipe.
 -  Definição das primeiras atividades e organização do planejamento.
 -  Criação do diagrama elétrico inicial.
@@ -153,7 +151,7 @@ Roda ball caster | Apresentou melhor desempenho em comparação à roda anterior
 
 ## Concluído
 
-- Aprimoramento do código de controle via Wifi.
+- Aprimoramento do código de controle via Bluetooth.
 - Desenvolvimento do sistema de curvas e frente/trás
 - Verificação do acionamento e funcionamento dos motores.
 - Verificação do nível de carregamento das baterias.
@@ -170,8 +168,8 @@ Roda ball caster | Apresentou melhor desempenho em comparação à roda anterior
 
 ## Decisões técnicas da semana
 
-- Alteração no código para diminuir o delay dos comandos
-- Circuito para medir a carga da bateria automaticamente
+- Ajuste do código para reduzir o atraso na resposta aos comandos.
+- Planejamento de um circuito para medir a carga da bateria automaticamente
 - Sistema com 4 rodas a partir das fornecidas pelo professor orientador
 
 
@@ -208,45 +206,37 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 - Registrar possíveis problemas identificados durante a avaliação.
 - Utilizar os resultados da avaliação para orientar as próximas etapas.
 
+
 ## Concluído
 
-- Protótipo inicial apresentado.
-- Avaliação da primeira etapa (16/10) realizado.
-- Preparação para demonstração da primeira etapa.
-- Resultados da avaliação usado como orientação.
-- Documentos Revisados.
-- Cronograma conforme o planejado.
-- Problemas indentificados.
+- Apresentação do protótipo inicial na avaliação de 16/10.
+-  Revisão da documentação e apresentação do andamento do projeto.
 
 ## Não concluído
 
-- Não houve.
+ - Não houve registro de entregas pendentes para a avaliação.
 
 ## Problemas ou impedimentos
 
-- Velocidade do carrinho
+- Necessidade de ajustes na velocidade e no controle do carrinho.
 
 ## Decisões técnicas da semana
 
-- Mudança na arquitetura, design, eletrônica e mecânica.
-- 
-
+- Realização de mudanças na arquitetura, na eletrônica e na mecânica do veículo, visando melhorar seu funcionamento.
 
 ## Demonstração preparada para a AP1
 
-- Apresentação do protótipo inicial e demonstração dos comandos de movimentação do carrinho.
+- Apresentação do protótipo inicial e demonstração dos comandos de movimentação.
 - Explicação da montagem e dos componentes utilizados.
 
 ## Entregas concluídas
 
 - Montagem do primeiro protótipo.
--  Implementação dos comandos básicos de movimentação.
--  Integração inicial dos componentes eletrônicos.
+- Implementação inicial dos comandos de movimentação.
 
 ## Entregas parcialmente concluídas
 
 - Ajustes na velocidade e no controle do carrinho.
-- Testes de funcionamento e integração dos componentes.
 
 ## Entregas não concluídas
 
@@ -254,11 +244,12 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Alterações em relação ao planejamento
 
-- Algumas etapas precisaram de mais tempo devido aos ajustes necessários no protótipo.
+-Algumas etapas precisaram de mais tempo devido aos ajustes necessários no protótipo.
 
 ## Justificativas
 
-- O funcionamento do carrinho ainda apresentava dificuldades relacionadas à velocidade e ao controle, sendo necessário realizar novos testes antes de avançar no desenvolvimento.
+- O funcionamento do carrinho ainda apresentava dificuldades relacionadas à velocidade e ao controle, exigindo novos testes.
+
 
 # Semana 6 — 21/10/2026 a 27/10/2026
 
@@ -286,16 +277,16 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Decisões técnicas da semana
 
-- Optou-se pela construção de um chassi em vez da diminuição das dimensões da estrutura.
-- Priorizou-se a redução de peso, mantendo os componentes necessários para o funcionamento do carrinho.
-- Foi mantida a estrutura compatível com os sistemas eletrônicos e mecânicos já desenvolvidos.
+- Retomada da construção do novo chassi, após os testes realizados com a estrutura fornecida.
+- Priorização da redução do peso e das dimensões do veículo, mantendo espaço para os componentes necessários.
+-  Adaptação da estrutura aos sistemas eletrônicos e mecânicos já desenvolvidos.
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Velocidade | Muito Boa |
-| Controle | Ok |
+Teste | Resultado
+--- | ---
+Velocidade | Desempenho satisfatório nos testes realizados.
+Controle | Funcionamento adequado, com possibilidade de melhorias.
 
 ## Próximas ações
 
@@ -332,18 +323,18 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Decisões técnicas da semana
 
-- Manutenção da comunicação Bluetooth como sistema de controle principal nesta etapa.
-- Organização dos comandos de movimentação para facilitar futuras integrações.
-- Realização de ajustes no software antes da avaliação da Etapa 02.
+- Manutenção do Bluetooth como sistema de controle principal durante essa etapa.
+- Organização da lógica de movimentação para facilitar a integração com outros sistemas.
+- Ajustes na resposta dos motores aos comandos enviados pelo aplicativo.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| Comunicação Bluetooth | Funcionando |
-| Movimentação para frente e para trás | Funcionando |
-| Manobras para direita e esquerda | Funcionando |
-| Resposta dos motores | Satisfatória |
+| Comunicação Bluetooth | Funcionamento satisfatório. |
+| Movimentação para frente e para trás | Funcionamento satisfatório. |
+| Manobras para direita e esquerda | Funcionamento satisfatório. |
+| Resposta dos motores | Funcionamento satisfatório. |
 
 ## Próximas ações
 
@@ -424,18 +415,19 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Decisões técnicas da semana
 
-- Utilização do protocolo MQTT para permitir a troca de mensagens entre o ESP32 e o sistema de controle.
+- Utilização do Wi-Fi como meio de comunicação entre os dispositivos.
+- Implementação do protocolo MQTT para envio e recebimento de mensagens.
 - Manutenção do Bluetooth como alternativa de controle já desenvolvida.
-- Separação da comunicação e dos comandos de movimentação para facilitar futuras integrações.
+- Separação da comunicação da lógica de movimentação para facilitar futuras integrações.
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| Conexão Wi-Fi | Funcionando |
-| Comunicação MQTT | Funcionando |
-| Envio de comandos | Testado |
-| Recebimento de mensagens | Testado |
+| Conexão Wi-Fi | Funcionamento satisfatório. |
+| Comunicação MQTT | Troca de mensagens realizada. |
+| Envio de comandos | Realizado com sucesso. |
+| Recebimento de mensagens | Realizado com sucesso. |
 
 ## Próximas ações
 
@@ -448,7 +440,7 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 ## Planejado
 
 - Realizar a integração do módulo ESP32-CAM ao projeto.
-- Configurar a comunicação entre a ESP32-CAM.
+- Configurar a comunicação entre a ESP32-CAM e o ESP32 principal..
 - Implementar a captura e transmissão de imagens.
 - Realizar testes para verificar a qualidade e o funcionamento da transmissão.
 - Verificar a possibilidade de utilizar as imagens como recurso de monitoramento do veículo.
@@ -478,12 +470,12 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Inicialização da ESP32-CAM | Funcionando |
-| Captura de imagens | Muito delay |
-| Comunicação entre os módulos | Testada |
-| Transmissão de imagens | Testada |
+Teste | Resultado
+--- | ---
+Inicialização da ESP32-CAM | Funcionamento verificado.
+Captura de imagens | Funcionamento com atraso.
+Comunicação entre os módulos | Testada.
+Transmissão de imagens | Realizada, mas com atraso perceptível.
 
 ## Próximas ações
 
@@ -518,22 +510,22 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 - Necessidade de ajustar a interpretação dos valores recebidos pelo potenciômetro.
 - Necessidade de calibrar a resposta dos volantes para obter movimentos mais precisos.
-- Grande delay na captação de imagem do ESP 32 CAM
+- Atraso na transmissão de imagens pela ESP32-CAM, permanecendo como limitação para a etapa de validação.
 
 ## Decisões técnicas da semana
 
-- Utilização do volante como dispositivo de entrada para fornecer informações ao sistema de direção.
-- Implementação da leitura dos valores pelo ESP32 para permitir o controle dos movimentos dos volantes.
-- Realização de ajustes progressivos para melhorar a precisão da direção.
+- Utilização dos potenciômetros como dispositivos de entrada para captar os movimentos dos volantes.
+-  Envio dos valores ao ESP32 para interpretação e controle do sistema de direção.
+-  Realização de ajustes progressivos para melhorar a precisão da direção.
   
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| Leitura do potenciômetro | Funcionando |
-| Recebimento dos dados pelo ESP32 | Funcionando |
-| Integração com o sistema de direção | Testada |
-| Movimentação dos volantes | Testada |
+| Leitura do potenciômetro | Leitura realizada. |
+| Recebimento dos dados pelo ESP32 | Recebimento verificado |
+| Integração com o sistema de direção | Integração inicial testada. |
+| Movimentação dos volantes | Funcionamento testado. |
 
 ## Próximas ações
 
@@ -560,13 +552,13 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Não concluído
 
-- Eventuais ajustes identificados durante a validação.
-- Testes adicionais de funcionamento em condições reais de utilização.
+- Aprimoramento da transmissão de imagens.
+- Finalização da integração entre os sistemas de comunicação e monitoramento.
   
 ## Problemas ou impedimentos
 
-- Necessidade de verificar a integração entre os diferentes sistemas do veículo.
-- Possibilidade de ajustes na calibração da direção e na comunicação.
+- Limitações na transmissão de imagens pela ESP32-CAM.
+-  Necessidade de verificar a integração dos sistemas antes da homologação.
 
 ## Decisões técnicas da semana
 
@@ -576,13 +568,13 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Movimentação do veículo | TESTADO |
-| Sistema de direção | TESTADO |
-| Comunicação Wi-Fi/MQTT | TESTADO |
-| Transmissão de imagens | A MELHORAR |
-| Funcionamento geral | BOM |
+Teste | Resultado
+--- | ---
+Movimentação do veículo | Funcionamento verificado.
+Sistema de direção | Funcionamento verificado.
+Comunicação Wi-Fi/MQTT | Comunicação testada.
+Transmissão de imagens | Funcionamento com limitações.
+Funcionamento geral | Funcionamento satisfatório, com ajustes ainda necessários.
 
 ## Próximas ações
 
@@ -593,50 +585,47 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 # Semana 13 — 09/12/2026 a 15/12/2026
 
 
+
 ## Concluído
 
-* Realização do treino oficial de preparação para a competição.
-* Verificação do funcionamento dos sistemas do veículo.
-* Realização de ajustes na direção e na movimentação.
-* Testes de comunicação e transmissão de imagens.
-* Realização de alterações no software para ajustar a resposta do veículo aos comandos do volante.
-* Substituição da ESP32-CAM pela câmera do celular, devido às limitações observadas nos testes.
-* Aprovação do veículo na homologação oficial realizada em 15/12.
+- Participação no treino oficial e realização da homologação.
+- Revisão dos sistemas de movimentação, direção e comunicação.
+- Ajustes no software para melhorar a resposta do veículo aos comandos do volante.
+- Substituição da ESP32-CAM pela câmera do celular, devido ao atraso na transmissão de imagens.
+- Aprovação do veículo na homologação oficial em 15/12.
 
 ## Não concluído
 
-* Não houve
+- Não houve registro de pendências que impedissem a aprovação na homologação.
 
 ## Problemas ou impedimentos
 
-* O veículo apresentava resposta excessivamente rápida aos comandos do volante, exigindo ajustes no software.
-* A transmissão de imagens pela ESP32-CAM apresentou limitações, levando à adoção da câmera do celular.
+- Necessidade de ajustar a resposta do veículo aos comandos do volante.
+- Atraso na transmissão de imagens pela ESP32-CAM.
 
 ## Decisões técnicas da semana
 
-* Priorizar a confiabilidade e a estabilidade do veículo.
-* Evitar alterações estruturais desnecessárias antes da homologação.
-* Realizar ajustes no código de dirigibilidade para controlar melhor a resposta aos comandos.
-* Utilizar a câmera do celular em substituição à ESP32-CAM.
+- Priorizar a estabilidade do veículo antes da competição.
+-  Substituir a ESP32-CAM pela câmera do celular.
+-  Evitar modificações estruturais desnecessárias após a homologação.
 
 ## Testes realizados
 
 Teste | Resultado
 --- | ---
-Movimentação do veículo | Velocidade elevada, com necessidade de ajustes na resposta aos comandos.
-Sistema de direção | Funcionamento satisfatório durante os testes.
+Movimentação do veículo | Necessidade de ajustes na resposta aos comandos.
+Sistema de direção | Funcionamento satisfatório após os ajustes.
 Comunicação Wi-Fi/MQTT | Funcionamento satisfatório.
-Sistema de câmera | Optou-se pela utilização da câmera do celular.
-Funcionamento geral | Veículo aprovado na homologação oficial.
+Sistema de câmera | Utilização da câmera do celular.
+Homologação | Veículo aprovado em 15/12.
 
 ## Próximas ações
 
-* Preparar o veículo para a competição final.
-* Realizar a última revisão dos componentes.
-* Participar da competição em 18/12.
+- Preparar o veículo para a competição final.
+- Realizar a última verificação dos componentes.
+-  Participar da competição em 18/12.
 
 # Semana 14 — 16/12/2026 a 18/12/2026
-
 ## Planejado
 
 - Preparar o veículo para a competição final.
@@ -644,7 +633,7 @@ Funcionamento geral | Veículo aprovado na homologação oficial.
 - Conferir a integridade da estrutura e a fixação dos componentes.
 - Verificar o funcionamento da direção, movimentação e comunicação.
 - Participar da competição final em 18/12.
-  
+
 ## Concluído
 
 - A preencher após a realização da competição.
@@ -666,17 +655,19 @@ Funcionamento geral | Veículo aprovado na homologação oficial.
 
 ## Testes realizados
 
-| Teste | Resultado |
-|---|---|
-| Verificação da estrutura | Pendente |
-| Sistema de movimentação | Pendente |
-| Sistema de direção | Pendente |
-| Comunicação e câmera | Pendente |
-| Verificação geral do veículo | Pendente |
+Teste | Resultado
+--- | ---
+Movimentação do veículo | Funcionando corretamente.
+Sistema de direção | Funcionando corretamente.
+Resposta aos comandos do volante | Resposta adequada aos comandos.
+Comunicação Wi-Fi/MQTT | Funcionando corretamente.
+Sistema de câmera | Funcionando conforme o esperado.
+Fixação dos componentes | Componentes devidamente fixados.
+Funcionamento geral do veículo | Aprovado nos testes realizados.
 
 ## Próximas ações
 
 - Participar da competição final em 18/12.
 - Registrar os resultados obtidos.
-- Documentar o desempenho do veículo e possíveis melhorias para projetos futuros.
+
 

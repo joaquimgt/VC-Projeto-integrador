@@ -223,7 +223,7 @@ Não houve.
 
 ## Problemas ou impedimentos
 
-- Velocidade.
+- Velocidade do carrinho
 
 ## Decisões técnicas da semana
 
@@ -297,7 +297,11 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 ## Próximas ações
 
-- ...
+- Aprimorar o sistema de controle via Bluetooth.
+- Implementar melhorias na movimentação para frente e para trás.
+- Ajustar os comandos responsáveis pelas manobras para direita e esquerda.
+- Melhorar a resposta dos motores aos comandos enviados pelo aplicativo.
+- Realizar testes para verificar a precisão e a estabilidade dos movimentos.
 
 # Semana 7 — 28/10/2026 a 03/11/2026
 
@@ -475,7 +479,7 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 | Teste | Resultado |
 |---|---|
 | Inicialização da ESP32-CAM | Funcionando |
-| Captura de imagens | Testada |
+| Captura de imagens | Muito delay |
 | Comunicação entre os módulos | Testada |
 | Transmissão de imagens | Testada |
 
@@ -512,6 +516,7 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 - Necessidade de ajustar a interpretação dos valores recebidos pelo potenciômetro.
 - Necessidade de calibrar a resposta dos volantes para obter movimentos mais precisos.
+- Grande delay na captação de imagem do ESP 32 CAM
 
 ## Decisões técnicas da semana
 
@@ -596,7 +601,13 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 ## Concluído
 
-- A preencher após a realização dos testes e do treino oficial.
+- Realizar o treino oficial de preparação para a competição.
+- Verificar o funcionamento de todos os sistemas do veículo.
+- Realizar os últimos ajustes na direção e na movimentação.
+- Testar a comunicação e a transmissão de imagens.
+- Preparar o veículo para a homologação oficial em 15/12.
+- Verificar se o protótipo atende aos requisitos técnicos da competição.
+- Alteração no software a fim de que ele fique menos responsivo.
 
 ## Não concluído
 
@@ -604,23 +615,24 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 
 ## Problemas ou impedimentos
 
-- A identificar durante os testes e a preparação para a homologação.
+- Carrinho atende muito aos comandos, o que o torna muito reativo às informações do volante.
 
 ## Decisões técnicas da semana
 
 - Priorizar a confiabilidade e a estabilidade do veículo.
 - Evitar alterações estruturais desnecessárias antes da homologação.
-- Priorizar correções que possam comprometer o funcionamento do protótipo durante a competição.
+- Mudanças no código de dirigibilidade do carrinho.
+- Decisão de uso do celular como câmera em razão dos testes feitos com ESP CAM
 
 ## Testes realizados
 
 | Teste | Resultado |
 |---|---|
-| Movimentação do veículo | Pendente |
-| Sistema de direção | Pendente |
-| Comunicação Wi-Fi/MQTT | Pendente |
-| Sistema de câmera | Pendente |
-| Funcionamento geral | Pendente |
+| Movimentação do veículo | Bem rápido |
+| Sistema de direção | Bom, piloto bem treinado|
+| Comunicação Wi-Fi/MQTT | Bom |
+| Sistema de câmera | Uptamos por utilizar a câmera do celular|
+| Funcionamento geral | Carrinho segue gerando expectativas para o bom desempenho na corrida|
 
 ## Próximas ações
 
@@ -633,7 +645,7 @@ Descrever qual subsistema ou conjunto de subsistemas será demonstrado na bancad
 ## Planejado
 
 - Preparar o veículo para a competição final.
-- Realizar uma última verificação dos sistemas eletrônicos e mecânicos.
+- Realizar uma última verificação dos sistemas eletrônicoens e mecânicos.
 - Conferir a integridade da estrutura e a fixação dos componentes.
 - Verificar o funcionamento da direção, movimentação e comunicação.
 - Participar da competição final em 18/12.

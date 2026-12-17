@@ -18,7 +18,7 @@
 
 ## Concluído
 
-- ## Concluído
+
 
 - Realização da reunião inicial da equipe.
 -  Definição das primeiras atividades e organização do planejamento.

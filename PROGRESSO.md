@@ -354,18 +354,15 @@ Controle | Funcionamento adequado, com possibilidade de melhorias.
 
 ## Concluído
 
-- Realização da Avaliação da Etapa 02.
-- Apresentação do carrinho com o novo chassi.
-- Demonstração do sistema de controle via Bluetooth.
 - Verificação do funcionamento dos principais componentes do protótipo.
 
 ## Não concluído
 
-- Não houve registro de atividades pendentes relacionadas à avaliação.
+- Não houve a Avaliação da Etapa 2
 
 ## Problemas ou impedimentos
 
-- Não houve registro de impedimentos relevantes durante a avaliação.
+- Não foi possível ter a avaliação.
 
 ## Decisões técnicas da semana
 

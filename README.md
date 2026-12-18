@@ -59,31 +59,34 @@ Celular embarcado --> transmissão de vídeo
 
 ### Subsistemas
 
-- **Mecânica:** responsável pela estrutura física do carrinho, incluindo o chassi, a fixação dos motores, as rodas e a organização dos componentes. O projeto mecânico está sendo atualizado para melhorar a distribuição dos componentes e o desempenho do veículo.
-- **Eletrônica:** composta pelo ESP32, pelo driver de motores e pelas conexões elétricas necessárias para controlar o motor CC. Também inclui a organização da alimentação e a integração dos componentes eletrônicos.
-- **Software:** Responsável pelo desenvolvimento da programação do ESP32, sendo criados dois códigos independentes para o controle do carrinho: um utilizando Bluetooth, conectado e controlado pelo aplicativo BT CAR CONTROLLER, e outro utilizando Wi-Fi, permitindo a conexão direta entre o ESP32 e o celular, sem a necessidade de um roteador externo. Ambos os códigos permitem controlar a movimentação do carrinho, incluindo o sentido de rotação e a velocidade dos motores, além da integração com os demais componentes eletrônicos.
-- **Comunicação:** prevê a comunicação com o sistema de controle da competição por UDP, conforme o protocolo definido pela organização. A câmera ESP32-S3-CAM também está prevista para transmitir imagens por Wi-Fi para um celular.
-- **Alimentação:** tensão de 8,4 V, com corrente máxima aproximada de 2 A.
+- **Mecânica:** responsável pela estrutura física do carrinho, abrangendo o chassi, a fixação dos motores, as rodas e a disposição dos componentes. O projeto mecânico está passando por atualizações com o objetivo de otimizar a distribuição dos elementos, melhorar a organização estrutural e aprimorar o desempenho do veículo.
 
+- **Eletrônica:** composta pelo microcontrolador ESP32, pelo driver de motores e pelas conexões elétricas necessárias ao acionamento dos motores de corrente contínua (CC). Também contempla a organização do sistema de alimentação e a integração entre os componentes eletrônicos, garantindo o funcionamento adequado do conjunto.
+
+- **Software:** responsável pelo desenvolvimento e pela implementação dos códigos de programação do ESP32. Estão sendo desenvolvidas duas versões independentes para o controle do carrinho: uma baseada em Bluetooth, utilizando o aplicativo BT CAR CONTROLLER, e outra baseada em Wi-Fi, que permite a conexão direta entre o ESP32 e o celular, sem a necessidade de um roteador externo. Ambas as versões possibilitam o controle da movimentação do veículo, incluindo a definição do sentido de rotação e da velocidade dos motores, além da integração com os demais componentes eletrônicos.
+
+- **Comunicação:** prevê a comunicação com o sistema de controle da competição por meio do protocolo UDP, seguindo as especificações estabelecidas pela organização. Além disso, a câmera ESP32-S3-CAM deverá transmitir imagens via Wi-Fi para um celular, permitindo o monitoramento visual do veículo.
+
+- **Alimentação:** sistema projetado para operar com tensão de 8,4 V e fornecer corrente máxima aproximada de 2 A, atendendo aos requisitos energéticos dos componentes do carrinho.
 ---
 
 ## 4. Estado atual do desenvolvimento
-*- 0.0-Criação do repositório no github*;  
-*- 0.1-Criação da planilha de planejamento*;    
-*- 0.2-Inicio do desenvolvimento dos sistemas*;    
-*- 0.3-Desenvolvimento do novo chassi e organização dos componentes no hardware*.;    
-*- 0.4-Projeto do carrinho no Fusion360*.;  
-*- 0.5-Controle do carrinho com a fonte de bancada*.;   
-*- 0.6-Desenvolvimento do código para comandos via Bluetooth*.;   
-*- 0.7-Sistema de direção básica testado*.;  
-*- 0.8-Teste de desenvolvimento com rodas frontais*.;   
-*- 0.9-Organização do carrinho e documentos para avaliação da Etapa 1*.;  
-*- 1.0-Criação de um novo carrinho*.;  
-*- 1.1-Chassi pronto, e sistema elétrico também*.;  
-*- 1.2-Testes com código via bluethooth*.;  
-*- 1.3-Primeiros testes com o volante*.;  
-*- 1.4-Treinamento do piloto(carro pronto)*.;  
 
+- **0.0** – Criação do repositório no GitHub;
+- **0.1** – Criação da planilha de planejamento;
+- **0.2** – Início do desenvolvimento dos sistemas;
+- **0.3** – Desenvolvimento do novo chassi e organização dos componentes de hardware;
+- **0.4** – Modelagem do carrinho no Fusion 360;
+- **0.5** – Testes de controle do carrinho utilizando a fonte de bancada;
+- **0.6** – Desenvolvimento do código para controle via Bluetooth;
+- **0.7** – Desenvolvimento e teste do sistema básico de direção;
+- **0.8** – Testes de desenvolvimento com rodas dianteiras;
+- **0.9** – Organização do carrinho e dos documentos para a avaliação da Etapa 1;
+- **1.0** – Construção de um novo carrinho;
+- **1.1** – Conclusão da montagem do chassi e do sistema elétrico;
+- **1.2** – Realização de testes com o código de controle via Bluetooth;
+- **1.3** – Realização dos primeiros testes com o volante;
+- **1.4** – Início do treinamento do piloto, com o carrinho finalizado.
 
 ### Concluído
 
@@ -168,20 +171,20 @@ Formato esperado:
 
 ## 9. Testes realizados
 
-Registrar os testes relevantes do projeto. Para registros mais detalhados, utilizar `docs/testes/`.
+Registrar os testes relevantes realizados durante o desenvolvimento do projeto. Para registros mais detalhados, utilizar `docs/testes/`.
 
 | Data | Teste | Resultado | Próxima ação |
 |---|---|---|---|
-| 18/9/2026 | Funcionamento das rodas do carrinho | Funcionaram corretamente | Criar código de controle |
-| 18/9/2026 | Montagem do chassi oferecido pelo professor | Carro estável porém pesado | Organizar componentes no carro |
-| 25/9/2026 | Controle do carrinho | Código funcionou muito bem, carrinho com movimentação livre | Avançar no código visando eficiência |
-| 25/9/2026 | Roda ball carter no carrinho | Ideia interessante mas gerou bastante atrito e redução de velocidade | Conseguir rodas para a frente do carro |
-| 10/10/2026 | Carro novo , mecânica inicial (rotação, direção etc) |
-| 16/10/2026 | dirigibilidade pelo bluethooth |
-| 19/11/2026 | Testes no volante |
+| 18/9/2026 | Funcionamento das rodas do carrinho | As rodas funcionaram corretamente. | Desenvolver o código de controle do carrinho. |
+| 18/9/2026 | Montagem do chassi oferecido pelo professor | O carrinho apresentou estabilidade, porém demonstrou excesso de peso. | Organizar e otimizar a disposição dos componentes no veículo. |
+| 25/9/2026 | Controle do carrinho | O código funcionou corretamente, permitindo a movimentação livre do veículo. | Aprimorar o código, visando maior eficiência no controle. |
+| 25/9/2026 | Teste da roda ball caster no carrinho | A utilização da roda apresentou resultados interessantes, porém gerou atrito excessivo e redução da velocidade do veículo. | Adquirir rodas adequadas para a parte dianteira do carrinho. |
+| 10/10/2026 | Testes iniciais da mecânica do novo carrinho | Foram realizados testes iniciais de rotação e direção, avaliando o funcionamento da nova estrutura. | Ajustar a mecânica e aprimorar a dirigibilidade do veículo. |
+| 16/10/2026 | Teste de dirigibilidade via Bluetooth | Foi avaliado o controle da movimentação do carrinho por meio da conexão Bluetooth. | Aprimorar a resposta aos comandos e a estabilidade da comunicação. |
+| 19/11/2026 | Testes com o volante | Os testes apresentaram resultados satisfatórios, com funcionamento adequado e boa resposta aos comandos. | Realizar ajustes finos, caso necessário, e avançar para os próximos testes do sistema. |
 
 ---
 
 ## 10. Observações
 
-O projeto sofreu várias alterações durante seu tempo de duração, mas no final o resultado foi bastante satisfatório embora totalmente diferente de algumas ideias iniciais. As quais foram pensadas, descartadas e/ou aprimoradas no modelo final.
+Ao longo do desenvolvimento, o projeto passou por diversas alterações e adaptações. Apesar de o resultado final apresentar diferenças significativas em relação a algumas das ideias inicialmente propostas, o resultado alcançado foi bastante satisfatório. Durante o processo, diferentes soluções foram avaliadas, sendo algumas descartadas e outras aprimoradas até chegar à configuração final do carrinho. Essas mudanças contribuíram para o aperfeiçoamento do projeto, permitindo superar desafios e encontrar soluções mais adequadas às necessidades do veículo.

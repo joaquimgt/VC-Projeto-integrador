@@ -222,8 +222,8 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Decisões técnicas da semana
 
-- Realização de mudanças na arquitetura, na eletrônica e na mecânica do veículo, visando melhorar seu funcionamento.
-
+- Foram realizadas alterações na arquitetura, nos sistemas eletrônicos e na estrutura mecânica do veículo, com o objetivo de aprimorar seu funcionamento, otimizar a distribuição dos componentes e reduzir o peso total do carrinho, tornando-o mais leve e eficiente.
+  
 ## Demonstração preparada para a AP1
 
 - Apresentação do protótipo inicial e demonstração dos comandos de movimentação.
@@ -244,7 +244,7 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 ## Alterações em relação ao planejamento
 
--Algumas etapas precisaram de mais tempo devido aos ajustes necessários no protótipo.
+-Algumas etapas precisarão de mais tempo devido aos ajustes necessários no protótipo.
 
 ## Justificativas
 
@@ -279,7 +279,7 @@ Nível de carregamento das baterias | Verificado; a descarga da bateria prejudic
 
 - Retomada da construção do novo chassi, após os testes realizados com a estrutura fornecida.
 - Priorização da redução do peso e das dimensões do veículo, mantendo espaço para os componentes necessários.
--  Adaptação da estrutura aos sistemas eletrônicos e mecânicos já desenvolvidos.
+- Adaptação da estrutura aos sistemas eletrônicos e mecânicos já desenvolvidos.
 
 ## Testes realizados
 
